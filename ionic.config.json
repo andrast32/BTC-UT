@@ -1,0 +1,7 @@
+{
+  "name": "BTC-UT",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
